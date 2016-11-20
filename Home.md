@@ -6,7 +6,10 @@ Welcome to the zyn-fusion-issues wiki!
 ## 3.0.0 Release
 
 ## 3.0.1rc1 Release
+- Linux install script does not check directory #26
+- Inconsistent UI Connection In LV2 Version With Jalv/Ardour #27
 - Crash when deleting patch comment text. #28
+- Linux install script does not check directory #29
 - Add Resize Callback To LV2 Version #30
 
 # Notes
