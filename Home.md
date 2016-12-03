@@ -20,7 +20,8 @@ Welcome to the zyn-fusion-issues wiki!
 
 ## 3.0.2
 - Incorrect version number in install-linux.sh #51
-- install-linux.sh requires the existence of /usr/share/zynaddsubfx #52 
+- install-linux.sh requires the existence of /usr/share/zynaddsubfx #52
+- install-linux.sh is doesn't have executable permissions #49
 
 # Notes
 - The Windows Version needs to merge linux changes
