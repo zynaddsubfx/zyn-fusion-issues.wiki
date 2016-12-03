@@ -12,6 +12,13 @@ Welcome to the zyn-fusion-issues wiki!
 - Linux install script does not check directory #29
 - Add Resize Callback To LV2 Version #30
 
+## 3.0.1
+
+## 3.0.2rc1
+
+## 3.0.2
+- Incorrect version number in install-linux.sh #51
+
 # Notes
 - The Windows Version needs to merge linux changes
 - The Linux Demo needs to be updated
