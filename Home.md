@@ -14,14 +14,27 @@ Welcome to the zyn-fusion-issues wiki!
 
 ## 3.0.1
 
-## 3.0.2rc1
-- Fix memory leak on closing GUI (windows only)
-
-
 ## 3.0.2
 - Incorrect version number in install-linux.sh #51
 - install-linux.sh requires the existence of /usr/share/zynaddsubfx #52
 - install-linux.sh is doesn't have executable permissions #49
+
+
+## 3.0.2rc1
+- Fix memory leak on closing GUI (windows only)
+
+## 3.0.2rc2
+
+- Add many optimizations improving general performance
+- Restructure layout code to improve performance when changing views
+- Remove dependency on GLPK/glpsol
+- Add runtime update for ADsynth modulator volume/frequency
+- Add drag operation for multiple harmonic manipuation
+- Fix microtonal .kbm/.scl file loading
+- Add sidebar kit toggle via middle-mouse
+- Rewrite file selector to fix various bugs
+- Fix window closing bug in standalone https://github.com/zynaddsubfx/zyn-fusion-issues/issues/17
+
 
 # Notes
 - The Windows Version needs to merge linux changes
