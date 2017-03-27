@@ -31,7 +31,7 @@ Welcome to the zyn-fusion-issues wiki!
 - Add runtime update for ADsynth modulator volume/frequency
 - Add drag operation for multiple harmonic manipuation
 - Fix microtonal .kbm/.scl file loading
-- Add sidebar kit toggle via middle-mouse
+- Add sidebar kit toggle via middle-mouse https://github.com/zynaddsubfx/zyn-fusion-issues/issues/73
 - Rewrite file selector to fix various bugs
 - Fix window closing bug in standalone https://github.com/zynaddsubfx/zyn-fusion-issues/issues/17
 - Re-enable Auto-save
