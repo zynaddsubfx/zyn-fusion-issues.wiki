@@ -34,3 +34,4 @@ Welcome to the zyn-fusion-issues wiki!
 - Add sidebar kit toggle via middle-mouse
 - Rewrite file selector to fix various bugs
 - Fix window closing bug in standalone https://github.com/zynaddsubfx/zyn-fusion-issues/issues/17
+- Re-enable Auto-save
