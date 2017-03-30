@@ -35,3 +35,4 @@ Welcome to the zyn-fusion-issues wiki!
 - Rewrite file selector to fix various bugs
 - Fix window closing bug in standalone https://github.com/zynaddsubfx/zyn-fusion-issues/issues/17
 - Re-enable Auto-save
+- Fix crash on File->quit when in plugin mode
