@@ -36,3 +36,4 @@ Welcome to the zyn-fusion-issues wiki!
 - Fix window closing bug in standalone https://github.com/zynaddsubfx/zyn-fusion-issues/issues/17
 - Re-enable Auto-save
 - Fix crash on File->quit when in plugin mode
+- Changes bank search sorting to use path+file (was just file based sort) https://github.com/zynaddsubfx/zyn-fusion-issues/issues/46
