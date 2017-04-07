@@ -39,3 +39,4 @@ Welcome to the zyn-fusion-issues wiki!
 - Changes bank search sorting to use path+file (was just file based sort) https://github.com/zynaddsubfx/zyn-fusion-issues/issues/46
 - Adds cursor indicator to various text fields https://github.com/zynaddsubfx/zyn-fusion-issues/issues/16
 - Fix octave knob in footer
+- Add configurable frames-per-second environmental variables for low end systems https://github.com/zynaddsubfx/zyn-fusion-issues/issues/85
