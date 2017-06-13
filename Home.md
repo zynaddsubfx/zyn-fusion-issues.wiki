@@ -40,3 +40,6 @@ Welcome to the zyn-fusion-issues wiki!
 - Adds cursor indicator to various text fields https://github.com/zynaddsubfx/zyn-fusion-issues/issues/16
 - Fix octave knob in footer
 - Add configurable frames-per-second environmental variables for low end systems https://github.com/zynaddsubfx/zyn-fusion-issues/issues/85
+
+# Next release
+- Fixes connections to remote machines
