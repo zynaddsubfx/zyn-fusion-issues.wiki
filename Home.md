@@ -43,3 +43,5 @@ Welcome to the zyn-fusion-issues wiki!
 
 # Next release
 - Fixes connections to remote machines
+- Adds macro/plugin-host automations
+- Adds floating point control of common filter parameters
