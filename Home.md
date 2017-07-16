@@ -45,3 +45,4 @@ Welcome to the zyn-fusion-issues wiki!
 - Fixes connections to remote machines
 - Adds macro/plugin-host automations
 - Adds floating point control of common filter parameters
+- Double click to reset parameters https://github.com/zynaddsubfx/zyn-fusion-issues/issues/14
