@@ -41,8 +41,13 @@ Welcome to the zyn-fusion-issues wiki!
 - Fix octave knob in footer
 - Add configurable frames-per-second environmental variables for low end systems https://github.com/zynaddsubfx/zyn-fusion-issues/issues/85
 
-# Next release
+# 3.0.2 extra
 - Fixes connections to remote machines
 - Adds macro/plugin-host automations
 - Adds floating point control of common filter parameters
 - Double click to reset parameters https://github.com/zynaddsubfx/zyn-fusion-issues/issues/14
+
+# 3.0.3
+- Plenty from kvr forums (TODO transfer them)
+- Add missing EQ Copy/Paste
+- Add missing Distort Copy/Paste
