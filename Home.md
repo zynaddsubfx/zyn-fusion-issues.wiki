@@ -48,6 +48,57 @@ Welcome to the zyn-fusion-issues wiki!
 - Double click to reset parameters https://github.com/zynaddsubfx/zyn-fusion-issues/issues/14
 
 # 3.0.3
-- Plenty from kvr forums (TODO transfer them)
+Summary:
+
+- Fix crash on close under some VST hosts
+- Fix (again) crash on File->quit in plugin host
+- Disable mouse control of VU/mixer meters
+- Fix bank path on windows VST
+- Fix Windows path nagivation to root dir
+- Darken file selection background
+- Add favorite selection clear via right-click
+- Add favorite deduplication
+- Fix partial clear of macro fields
+- Add default to macro offset/gain
+- Prevent multiple dropdowns from existing in the UI
+- Fix crash in batch harmonic edit
+- Fix read-only operations on windows due to platform specific usleep()
+- Fix "Quarter" misspelling
+- Fix error backtrace window on windows
+- Fix stuck notes when disabling part
+- Fix inverted left/right in mixer VU
+- Fix disconnected Sub Synth filter visualization
+- Fix crashes related to filter visualization when changing views
+- Fix delayed updates when using double-click resets
+- Fix crash with no-favorites
+- Fix crash when changing to distortion view
+- Fix bug related to loading filter parameters in old VST saves
+- Fix some keyboard events in some VST hosts (e.g. FL Studio)
+- Fix saving effects from fusion UI
+- Fix unlabeled cutoff/resonance/gain in dynamic filter
+- Fix effect group scroll behavior
+- Fix backspace in part setting's part name
+- Fix repeated keyboard note-on events
+- Remove extra virtual keyboard key
+- Connect LFO graphical representation drag events to underlying parameters
+- Fix crash from midi automation meta-feedback
+- Add visual indicator of click for copy/paste buttons
 - Add missing EQ Copy/Paste
 - Add missing Distort Copy/Paste
+
+Unknown
+-------
+
+- Access to non- C:\\ drive? (it should be reachable via typing)
+- Likely fixed Addsynth resonance copy/paste (I had thought this was connected, but I guess
+not)
+- Likely fixed Voice copy/paste (at some point this worked, I just have to locate the
+regression)
+
+TODO
+----
+
+- Octave knob on virtual keyboard
+- Add automatic vertical scroll for long tooltips
+- Fix the alignment of the OSC tab in ADDsynth
+- Bounding box issue in the first harmonic in the OSC view
