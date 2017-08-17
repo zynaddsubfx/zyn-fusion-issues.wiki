@@ -97,7 +97,6 @@ Unknown
 TODO
 ----
 
-- Octave knob on virtual keyboard
 - Add automatic vertical scroll for long tooltips
 - Fix the alignment of the OSC tab in ADDsynth
 - Bounding box issue in the first harmonic in the OSC view
