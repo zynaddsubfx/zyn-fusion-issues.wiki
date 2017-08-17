@@ -85,15 +85,14 @@ Summary:
 - Add visual indicator of click for copy/paste buttons
 - Add missing EQ Copy/Paste
 - Add missing Distort Copy/Paste
+- Fixed Addsynth resonance copy/paste
+- Fixed Voice copy/paste
 
 Unknown
 -------
 
 - Access to non- C:\\ drive? (it should be reachable via typing)
-- Likely fixed Addsynth resonance copy/paste (I had thought this was connected, but I guess
-not)
-- Likely fixed Voice copy/paste (at some point this worked, I just have to locate the
-regression)
+
 
 TODO
 ----
