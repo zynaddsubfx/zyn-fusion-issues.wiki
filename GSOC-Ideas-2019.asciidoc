@@ -1,0 +1,17 @@
+This page is being used to collect ideas and proposals for GSOC 2019 projects.
+
+Each idea should look like:
+
+== A short descriptive title
+
+Description:: What is the problem that motivates the project? What does it roughly involve doing?
+
+Expected outcome:: What should the student be expected to deliver at the end of the summer?
+
+Skills preferred:: What technologies does an individual need some experience in to accomplish this particular project?
+
+Possible mentors:: Who within the zynaddsubfx organization could help guide the student?
+
+Difficulty:: How challenging will it be to finish the deliverable in the time available to the student?
+
+Type:: What category would you place this project in?
