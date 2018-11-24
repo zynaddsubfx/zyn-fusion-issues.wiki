@@ -15,3 +15,13 @@ Possible mentors:: Who within the zynaddsubfx organization could help guide the 
 Difficulty:: How challenging will it be to finish the deliverable in the time available to the student?
 
 Type:: What category would you place this project in?
+
+
+== Brainstorm
+
+- Oversampling: fundamental, eliminate or greatly minimize the aliasing in addsynth for waveform modulation (e.g. FM modulation)
+- Envelope curves: caoliver, add bezier like curve functionality to envelopes and other extensions to make them easier to control
+- BPM sync: johnanes, add beat based synchronization to a minimum of the LFOs using an external signal to establish the beat frequency and phase
+- Signal Scopes: fundamental, expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
+- True mono mode: ???, change the internals to allow true retriggering of envelopes to ensure that only one note is active at a time.
+- Enhanced Automation control: ???, expand the host automation and MIDI learn functionality for easier to use and non-linear parameter mappings.
