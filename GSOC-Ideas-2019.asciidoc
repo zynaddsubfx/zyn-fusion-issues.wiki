@@ -17,9 +17,20 @@ Difficulty:: How challenging will it be to finish the deliverable in the time av
 Type:: What category would you place this project in?
 
 
+== Oversampling for modulation anti-aliasing
+
+Description:: When modulating an audio signal higher frequency harmonics are typically produced. These higher frequency harmonics become undesirable if they exceed the nyqust frequency, creating aliasing. It is possible to avoid aliasing by processing the modulation at a higher sampling rate (oversampling), removing high frequency components, and downsampling. The addition of oversampling would greatly improve the quality of existing modulation options. The GSOC student would implement oversampling with the additive synthesis engine, adjust the input frequencies being streamed into the oversampled section of code, and provide user control to the level of oversampling.
+
+Skills preferred:: embedded C/C++ preferred, math background with very basic exposure to signal processing preferred
+
+Possible mentors:: fundamental 
+
+Difficulty:: Moderate (Easy with prior signal processing experience)
+
+Type:: Signal Processing Infastructure
+
 == Brainstorm
 
-- Oversampling: fundamental, eliminate or greatly minimize the aliasing in addsynth for waveform modulation (e.g. FM modulation)
 - Envelope curves: caoliver, add bezier like curve functionality to envelopes and other extensions to make them easier to control
 - BPM sync: johnanes, add beat based synchronization to a minimum of the LFOs using an external signal to establish the beat frequency and phase
 - Signal Scopes: fundamental, expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
