@@ -41,12 +41,26 @@ Possible mentors:: caoliver
 
 Skills preferred:: Ruby and light C/C++ experience preferred
 
+Difficulty:: Easy unless scope is increased
+
 Type:: User interface/parameter control
+
+== True Mono Mode
+
+Description:: Synthesizers either play multiple notes (polyphonic) or only a single note at a time (monophonic). ZynAddSubFX has a pseudo-monophonic mode, for it to be a true monophonic mode however, the existing note needs to be updated rather than the current approach. Currently ZynAddSubFX creates a new note and releases the old note. To correct the current behavior, envelopes on the existing note will need to be re-triggered, and oscillators will need to be updated in place. This becomes more complex when taking smooth frequency changes into account (via portamento). The GSoC student would replace the existing monophonic mode with one designed to replicate the behavior of a classical analog synthesizer.
+
+Expected outcome:: An updated monophonic mode which would retrigger envelopes in place and update existing wavetables in a smooth fashion.
+
+Possible mentors:: ???
+
+Difficulty:: Moderate
+
+Skills preferred:: C/C++
+
+Type:: Infrastructure
 
 == Brainstorm
 
-
 - BPM sync: johnanes, add beat based synchronization to a minimum of the LFOs using an external signal to establish the beat frequency and phase
 - Signal Scopes: fundamental, expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
-- True mono mode: ???, change the internals to allow true retriggering of envelopes to ensure that only one note is active at a time.
 - Enhanced Automation control: ???, expand the host automation and MIDI learn functionality for easier to use and non-linear parameter mappings.
