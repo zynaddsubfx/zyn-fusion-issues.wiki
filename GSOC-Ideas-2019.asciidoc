@@ -21,17 +21,31 @@ Type:: What category would you place this project in?
 
 Description:: When modulating an audio signal higher frequency harmonics are typically produced. These higher frequency harmonics become undesirable if they exceed the nyqust frequency, creating aliasing. It is possible to avoid aliasing by processing the modulation at a higher sampling rate (oversampling), removing high frequency components, and downsampling. The addition of oversampling would greatly improve the quality of existing modulation options. The GSOC student would implement oversampling with the additive synthesis engine, adjust the input frequencies being streamed into the oversampled section of code, and provide user control to the level of oversampling.
 
+Expected outcome:: Basic user configurable 1x, 2x, and 4x oversampling should be available for Zyn's Add Synth.
+
 Skills preferred:: embedded C/C++ preferred, math background with very basic exposure to signal processing preferred
 
 Possible mentors:: fundamental 
 
-Difficulty:: Moderate (Easy with prior signal processing experience)
+Difficulty:: Moderate
 
-Type:: Signal Processing Infastructure
+Type:: Signal Processing Infrastructure
+
+== Extended Envelope curves
+
+Description:: Envelopes for amplitude/frequency/filters control parameters over time. The envelopes in ZynAddSubFX provide the opportunity to define output values at selected times which are interpolated between with linear interpolation or logarithmic interpolation. Extending the interpolation to be user-parameterize-able will increase the versatility of envelopes. The GSoC student will work on extending the interpolation methods of envelopes and provide intuitive methods for the user to interact with the new degrees of freedom.
+
+Expected outcome:: new User control-able envelope shapes will be exposed in the user interface with an intuitive way of manipulating the new controls.
+
+Possible mentors:: caoliver
+
+Skills preferred:: Ruby and light C/C++ experience preferred
+
+Type:: User interface/parameter control
 
 == Brainstorm
 
-- Envelope curves: caoliver, add bezier like curve functionality to envelopes and other extensions to make them easier to control
+
 - BPM sync: johnanes, add beat based synchronization to a minimum of the LFOs using an external signal to establish the beat frequency and phase
 - Signal Scopes: fundamental, expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
 - True mono mode: ???, change the internals to allow true retriggering of envelopes to ensure that only one note is active at a time.
