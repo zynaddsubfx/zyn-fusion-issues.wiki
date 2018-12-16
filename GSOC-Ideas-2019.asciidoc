@@ -73,7 +73,18 @@ Skills preferred:: C/C++
 
 Type:: Host integration
 
+== Signal Scopes
+
+Description:: expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
+
+Possible mentors:: fundamental
+
+Difficulty:: Medium
+
+Skills preferred:: C/C++ & some Ruby
+
+Type:: Infastructure
+
 == Brainstorm
 
-- Signal Scopes: fundamental, expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
 - Enhanced Automation control: ???, expand the host automation and MIDI learn functionality for easier to use and non-linear parameter mappings.
