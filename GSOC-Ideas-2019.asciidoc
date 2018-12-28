@@ -25,7 +25,7 @@ Expected outcome:: Basic user configurable 1x, 2x, and 4x oversampling should be
 
 Skills preferred:: embedded C/C++ preferred, math background with very basic exposure to signal processing preferred
 
-Possible mentors:: fundamental 
+Possible mentors:: fundamental (Mark McCurry)
 
 Difficulty:: Moderate
 
@@ -37,7 +37,7 @@ Description:: Envelopes for amplitude/frequency/filters control parameters over 
 
 Expected outcome:: new User control-able envelope shapes will be exposed in the user interface with an intuitive way of manipulating the new controls.
 
-Possible mentors:: caoliver
+Possible mentors:: caoliver (Christopher A. Oliver)
 
 Skills preferred:: Ruby and light C/C++ experience preferred
 
@@ -61,11 +61,12 @@ Type:: Infrastructure
 
 == BPM sync
 
-Description:: add beat based synchronization to a minimum of the LFOs using an external signal to establish the beat frequency and phase
+Description:: Add beat based synchronization to the LFOs (and possibly other things, like envelopes) using an external signal to establish the beat frequency and phase.
 
-Expected outcome:: User controls to set LFO frequency to a scaled version of the host provided BPM
+Expected outcome:: User controls to set LFO phase and frequency to a scaled version of the host provided BPM. User can write a song in a DAW of choice (Ardour, LMMS, ...) to demonstrate that it is working. For zyn's LV2 plugin, 
+the https://github.com/DISTRHO/DPF/blob/bbca5beee33c0097089241183ee45f4ffcc05daa/distrho/DistrhoPlugin.hpp#L512[TimePosition] packet shall be used to get the time from the host (as long as it is valid). An LFO should be synched exactly if zyn is running host-controlled and the time packets are marked valid and the LFO is being marked to synch in the GUI (default should be no synch, in order to not change the LFO speed of loaded presets).
 
-Possible mentors:: johnanes
+Possible mentors:: DrSegfault (Johannes Lorenz)
 
 Difficulty:: Easy
 
@@ -77,7 +78,7 @@ Type:: Host integration
 
 Description:: expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
 
-Possible mentors:: fundamental
+Possible mentors:: fundamental (Mark McCurry)
 
 Difficulty:: Medium
 
