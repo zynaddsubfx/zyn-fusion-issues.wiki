@@ -47,11 +47,11 @@ Type:: User interface/parameter control
 
 == True Mono Mode
 
-Description:: Synthesizers either play multiple notes (polyphonic) or only a single note at a time (monophonic). ZynAddSubFX has a pseudo-monophonic mode, for it to be a true monophonic mode however, the existing note needs to be updated rather than the current approach. Currently ZynAddSubFX creates a new note and releases the old note. To correct the current behavior, envelopes on the existing note will need to be re-triggered, and oscillators will need to be updated in place. This becomes more complex when taking smooth frequency changes into account (via portamento). The GSoC student would replace the existing monophonic mode with one designed to replicate the behavior of a classical analog synthesizer.
+Description:: Synthesizers either play multiple notes (polyphonic) or only a single note at a time (monophonic). ZynAddSubFX has a pseudo-monophonic mode, for it to be a true monophonic mode however, the existing note needs to be updated rather than the current approach. Currently, ZynAddSubFX creates a new note and simply releases the old note. To correct the current behavior, envelopes on the existing note will need to be re-triggered, and oscillators will need to be updated in place. This becomes more complex when taking smooth frequency changes into account (via portamento). The GSoC student would replace the existing monophonic mode with one designed to replicate the behavior of a classical analog synthesizer.
 
 Expected outcome:: An updated monophonic mode which would retrigger envelopes in place and update existing wavetables in a smooth fashion.
 
-Possible mentors:: ???
+Possible mentors:: fundamental (Mark McCurry)
 
 Difficulty:: Moderate
 
