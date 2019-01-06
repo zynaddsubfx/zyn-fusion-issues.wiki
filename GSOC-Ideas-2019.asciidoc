@@ -76,7 +76,9 @@ Type:: Host integration
 
 == Signal Scopes
 
-Description:: expand the existing signal tapping functionality to view waveform data in an oscilloscope like view or a spectral view to help guide signal construction
+Description:: Within a synthesizer like ZynAddSubFX, there are a large number of intermediate values and signals. When learning about Zyn in particular or sound design in general, these intermediaries are a useful tool for understanding what is occurring under the hood. As of 3.0.0, Zyn has a signal tapping system designed to watch live intermediary values including the envelope/LFO states. The GSoC student will be responsible for extending the system to capture waveform data in a low overhead implementation. Once waveform data is captured, then it will be presented in the user interface using an oscilloscope like view. If time permits, then an additional spectrum view would also be useful.
+
+Expected outcome:: The GSoC student is expected to provide oscilloscope like views of intermediate signals for Add synth, Sub synth, Pad synth, and the distortion effect.
 
 Possible mentors:: fundamental (Mark McCurry)
 
