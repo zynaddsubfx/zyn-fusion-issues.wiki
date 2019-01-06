@@ -84,8 +84,18 @@ Difficulty:: Medium
 
 Skills preferred:: C/C++ & some Ruby
 
-Type:: Infastructure
+Type:: Infrastructure
 
-== Brainstorm
+== Enhanced Automation Control
 
-- Enhanced Automation control: ???, expand the host automation and MIDI learn functionality for easier to use and non-linear parameter mappings.
+Description:: ZynAddSubFX provides an automation system to streamline parameter control from plugin hosts and from hardware MIDI devices. As automation is built for fast manipulation of complex parameters in Zyn, there is a variety  of usability challenges. Quickly viewing or changing mappings, for instance, can take longer than expected and as such can be enhanced with additional visualizations and tuned workflows. Non-linear mappings are not currently implemented, but the underlying infrastructure can be generalized to support them. Design trade-offs between MIDI devices and host automations are still in flux. Additional details can be seen https://github.com/zynaddsubfx/zyn-fusion-issues/issues/77[here] and http://zynaddsubfx.sourceforge.net/proposals/automation/parameter-automation-future-plan.html[here].
+
+Expected outcome:: The GSoC student would be expected to provide non-linear mappings to automation controls, more flexible assignment tools, and minor usability enhancements to the automation system.
+
+Possible mentors:: fundamental (Mark McCurry)
+
+Difficulty:: Medium
+
+Skills preferred:: some C++, some Ruby, some prior exposure to music composition
+
+Type:: Workflow/Usability
