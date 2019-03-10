@@ -53,7 +53,7 @@ Expected outcome:: An updated monophonic mode which would retrigger envelopes in
 
 Possible mentors:: fundamental (Mark McCurry)
 
-Difficulty:: Moderate
+Difficulty:: Easy-to-Moderate
 
 Skills preferred:: C/C++
 
